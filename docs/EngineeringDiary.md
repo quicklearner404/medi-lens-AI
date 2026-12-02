@@ -542,3 +542,21 @@ REGRESSION fully_correct: 0.966 < baseline 0.971
 ```
 
 So the 0.8 threshold isn't arbitrary any more: loosening it produces six wrong medicines, and CI would stop it.
+
+---
+
+# Day 4
+
+**Date:** December 2, 2026
+
+## Starting the app properly
+
+The `frontend/` folder was still the Flutter template: a counter app called "frontend", with project folders for Linux, macOS and Windows. Before building screens I cleaned it up:
+
+- renamed the app to **MediLens** everywhere (Android app ID `com.medilens.app`, iOS bundle ID, web title)
+- removed the desktop platform folders. MediLens is a phone app, and these generated C++ files were also why GitHub listed the repository's main language as C++.
+- replaced the counter with a minimal app shell and a theme, plus a test that the app opens
+
+### A small decision
+
+The newest Flutter release marks `package:flutter/material.dart` as deprecated in favour of a separate Material package. I'm keeping the standard import for now: the separate package needs that newest Flutter version, and I want the app to build on the slightly older versions most machines and tutorials still use. It's a single import to change later.
