@@ -8,9 +8,11 @@ Nothing is stored.
 
 from __future__ import annotations
 
+import os
 from dataclasses import asdict
 
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from medilens import __version__
@@ -29,6 +31,12 @@ class AnalyzeResponse(BaseModel):
 def create_app(analyzer: PrescriptionAnalyzer | None = None) -> FastAPI:
     app = FastAPI(title="MediLens API", version=__version__)
     app.state.analyzer = analyzer
+
+    # The web version of the app is served from another origin. The API has no
+    # cookies or accounts, so allowing any origin exposes nothing extra.
+    origins = os.getenv("MEDILENS_CORS_ORIGINS", "*").split(",")
+    app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"],
+                       allow_headers=["Content-Type"])
 
     def get_analyzer() -> PrescriptionAnalyzer:
         if app.state.analyzer is None:

@@ -101,3 +101,14 @@ def test_unreachable_database_is_reported_on_the_card_not_as_an_error(druginfo):
     card = response.json()["medicines"][0]
     assert not card["recognised"]
     assert "could not be reached" in card["needs_review"][0]
+
+
+def test_browser_apps_on_other_origins_may_call_the_api(client):
+    response = client.options(
+        "/analyze",
+        headers={"Origin": "https://medilens.example", "Access-Control-Request-Method": "POST",
+                 "Access-Control-Request-Headers": "content-type"},
+    )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] in {"*", "https://medilens.example"}
