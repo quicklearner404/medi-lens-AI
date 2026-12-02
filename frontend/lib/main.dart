@@ -1,13 +1,17 @@
 import 'package:flutter/material.dart';
 
+import 'screens/home_screen.dart';
+import 'services/api_client.dart';
 import 'theme.dart';
 
 void main() {
-  runApp(const MediLensApp());
+  runApp(MediLensApp(api: MediLensApi()));
 }
 
 class MediLensApp extends StatelessWidget {
-  const MediLensApp({super.key});
+  const MediLensApp({super.key, required this.api});
+
+  final MediLensApi api;
 
   @override
   Widget build(BuildContext context) {
@@ -15,28 +19,7 @@ class MediLensApp extends StatelessWidget {
       title: 'MediLens',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
-      home: const HomeScreen(),
-    );
-  }
-}
-
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('MediLens')),
-      body: const Center(
-        child: Padding(
-          padding: EdgeInsets.all(24),
-          child: Text(
-            'Understand what is on your prescription: what each medicine is, '
-            'how you were told to take it, and what to watch out for.',
-            textAlign: TextAlign.center,
-          ),
-        ),
-      ),
+      home: HomeScreen(api: api),
     );
   }
 }

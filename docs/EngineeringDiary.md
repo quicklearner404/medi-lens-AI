@@ -597,3 +597,18 @@ The disclaimer sits at the end of the list, and an empty result explains what to
 ### Testing
 
 Widget tests render the real backend response and check that the red banner appears only on Lexapro, that Esita shows "Not recognised" but still shows its directions, and that the confirmation note appears for "omeprazol". One test first failed because the list builds cards lazily as you scroll, so it found 3 of the 4 cards; the test now scrolls to each one.
+
+---
+
+## Typing a prescription
+
+The first complete path through the app: **Home → type or paste → "Explain my medicines" → cards**.
+
+- The text screen is built to be shared with the camera. When a photo is read, the same screen opens with the recognised text filled in and the title "Check the text", so the user always checks what was read before it's analysed. A misread letter in a medicine name is exactly what can turn one drug into another.
+- "Try an example" fills in a sample prescription, so anyone can try the app without having one to hand.
+- While waiting, the button says "Reading your medicines…". Errors appear as a sentence under the text box, not a pop-up that disappears.
+- The disclaimer is on the home screen as well as under the results.
+
+### Testing
+
+Widget tests drive the whole path with a fake server: the example prescription is sent and the cards appear (including Lexapro's red banner); empty text is stopped before any request is made; a network failure shows "Could not reach MediLens…".
