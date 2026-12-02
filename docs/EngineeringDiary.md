@@ -637,3 +637,11 @@ I can't test real photos here; that needs a phone. Testing on a real device, wit
 A GitHub Actions workflow now runs on every change to the app: `flutter analyze`, the widget tests, and a release build of the Android APK, uploaded as a downloadable artifact. I install it on my phone from there.
 
 The backend address is set at build time from a repository variable (`MEDILENS_API_URL`), so the same code can point at a local server during development or at the deployed API, without editing code.
+
+---
+
+## Deploying the API
+
+`render.yaml` describes the backend for Render's free plan: install the package from `backend/`, start uvicorn, and check `/health`. I tested the exact build command in a fresh Python 3.12 environment first. A clean `pip install .` includes the local brand and synonym lists, and the server starts and answers a real prescription.
+
+The free plan sleeps when idle, so the first request after a while takes about a minute. That's fine for a demo, and the app's 60-second timeout and "taking too long" message cover it.

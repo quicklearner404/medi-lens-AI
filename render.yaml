@@ -1,0 +1,13 @@
+# One-click deployment of the MediLens API on Render (render.com, free plan).
+services:
+  - type: web
+    name: medilens-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install .
+    startCommand: uvicorn medilens.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
