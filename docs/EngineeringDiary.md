@@ -651,3 +651,11 @@ The free plan sleeps when idle, so the first request after a while takes about a
 ## Rewriting the README
 
 The old README described the original plan: Firebase, PostgreSQL, RAG and lab reports. It now describes what actually exists: the problem and why I'm building it, screenshots of the app, the safety decisions, the evaluation with its limits stated plainly, how to run and deploy it, and what's still missing. The original PRD and architecture documents stay, labelled as the larger plan that Version 1 deliberately narrowed.
+
+---
+
+## The API is live
+
+The backend now runs on Render's free plan at **https://medilens-api.onrender.com**, in the US East region. I chose it over a server closer to Pakistan because the phone makes one request, while the server makes several requests per medicine to RxNorm, openFDA and MedlinePlus, which are all in the US. A three-medicine prescription takes about 3 seconds end to end.
+
+The app now uses this address by default, so the APK built by CI works on a phone straight away. The `MEDILENS_API_URL` variable can still point a build somewhere else.

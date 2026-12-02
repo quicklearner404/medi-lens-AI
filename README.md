@@ -80,9 +80,9 @@ flutter test
 flutter run --dart-define=API_URL=http://10.0.2.2:8000   # Android emulator → local backend
 ```
 
-Every change builds an installable APK in GitHub Actions (**App** workflow → artifact `medilens-apk`). Set the repository variable `MEDILENS_API_URL` to the deployed backend before building.
+Every change builds an installable APK in GitHub Actions (**App** workflow → artifact `medilens-apk`) that talks to the deployed API at https://medilens-api.onrender.com. Set the repository variable `MEDILENS_API_URL` to point builds somewhere else.
 
-**Deploying the API:** `render.yaml` deploys the backend on Render's free plan (New → Blueprint → this repository).
+**Deploying the API:** the API runs on Render's free plan at https://medilens-api.onrender.com (`/docs` for the interactive API). `render.yaml` describes the same setup as a Blueprint. The free plan sleeps when idle, so the first request after a while can take up to a minute.
 
 ## Status
 

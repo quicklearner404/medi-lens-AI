@@ -28,8 +28,8 @@ jobs:
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
       - name: Build Android APK
-        # MEDILENS_API_URL is a repository variable pointing at the deployed backend.
-        run: flutter build apk --release --dart-define=API_URL=${{ vars.MEDILENS_API_URL || 'http://10.0.2.2:8000' }}
+        # Uses the deployed API unless the MEDILENS_API_URL repository variable overrides it.
+        run: flutter build apk --release --dart-define=API_URL=${{ vars.MEDILENS_API_URL || 'https://medilens-api.onrender.com' }}
       - uses: actions/upload-artifact@v4
         with:
           name: medilens-apk

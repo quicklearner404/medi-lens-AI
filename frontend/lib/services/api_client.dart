@@ -6,7 +6,7 @@ import 'package:http/http.dart' as http;
 import '../models/analysis.dart';
 
 /// Set at build time: flutter run --dart-define=API_URL=https://...
-const defaultApiUrl = String.fromEnvironment('API_URL', defaultValue: 'http://10.0.2.2:8000');
+const defaultApiUrl = String.fromEnvironment('API_URL', defaultValue: 'https://medilens-api.onrender.com');
 
 class ApiException implements Exception {
   const ApiException(this.message);
