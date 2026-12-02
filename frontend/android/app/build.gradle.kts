@@ -26,6 +26,7 @@ android {
         release {
             // The APK is for testing on my own phone, so it is signed with the debug key.
             signingConfig = signingConfigs.getByName("debug")
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
 }
