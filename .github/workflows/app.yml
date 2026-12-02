@@ -1,0 +1,37 @@
+name: App
+
+on:
+  push:
+    branches: [main]
+    paths: ["frontend/**", ".github/workflows/app.yml"]
+  pull_request:
+    paths: ["frontend/**", ".github/workflows/app.yml"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
+      - name: Build Android APK
+        # MEDILENS_API_URL is a repository variable pointing at the deployed backend.
+        run: flutter build apk --release --dart-define=API_URL=${{ vars.MEDILENS_API_URL || 'http://10.0.2.2:8000' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: medilens-apk
+          path: frontend/build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 30

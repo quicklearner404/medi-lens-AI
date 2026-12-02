@@ -629,3 +629,11 @@ The home screen now offers **Scan a prescription** (camera) and **Choose a photo
 The camera and the text recognizer are passed into the home screen, so the tests use a fake photo and a fake reader: the recognised text opens for checking, an unreadable photo shows the advice, cancelling the camera does nothing, and the web version only offers typing.
 
 I can't test real photos here; that needs a phone. Testing on a real device, with real prescriptions in different lighting, is the next important step.
+
+---
+
+## Building the Android app in CI
+
+A GitHub Actions workflow now runs on every change to the app: `flutter analyze`, the widget tests, and a release build of the Android APK, uploaded as a downloadable artifact. I install it on my phone from there.
+
+The backend address is set at build time from a repository variable (`MEDILENS_API_URL`), so the same code can point at a local server during development or at the deployed API, without editing code.
