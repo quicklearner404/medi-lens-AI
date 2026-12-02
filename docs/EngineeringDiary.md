@@ -578,3 +578,22 @@ Network failures, timeouts and server errors become a sentence the app can show 
 ### Privacy, again
 
 The client sends only the prescription's text. Text recognition happens on the phone, so the photo never leaves it.
+
+---
+
+## The medicine card
+
+This is the screen that matters most, so I designed it around what a patient should notice first:
+
+1. **"Don't stop this medicine suddenly"** in a red banner at the top, quoting the official label's own words. If I'd had this card for my SSRI, this is the line I needed.
+2. **Anything to double-check** in amber: an unrecognised name, or "Read as omeprazole. Please confirm."
+3. **How you were told to take it**: the plain-English directions, with the original line underneath so the user can compare it with the paper.
+4. **What it is** (MedlinePlus) and **what it's approved for** (FDA label).
+5. **Warnings from the label**, collapsed by default, because a wall of warnings scares people more than it informs them.
+6. **Sources** as buttons that open MedlinePlus and DailyMed.
+
+The disclaimer sits at the end of the list, and an empty result explains what to check ("Medicine lines usually start with Tab, Cap or Syp") instead of showing a blank screen.
+
+### Testing
+
+Widget tests render the real backend response and check that the red banner appears only on Lexapro, that Esita shows "Not recognised" but still shows its directions, and that the confirmation note appears for "omeprazol". One test first failed because the list builds cards lazily as you scroll, so it found 3 of the 4 cards; the test now scrolls to each one.
