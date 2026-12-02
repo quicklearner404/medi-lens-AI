@@ -645,3 +645,9 @@ The backend address is set at build time from a repository variable (`MEDILENS_A
 `render.yaml` describes the backend for Render's free plan: install the package from `backend/`, start uvicorn, and check `/health`. I tested the exact build command in a fresh Python 3.12 environment first. A clean `pip install .` includes the local brand and synonym lists, and the server starts and answers a real prescription.
 
 The free plan sleeps when idle, so the first request after a while takes about a minute. That's fine for a demo, and the app's 60-second timeout and "taking too long" message cover it.
+
+---
+
+## Rewriting the README
+
+The old README described the original plan: Firebase, PostgreSQL, RAG and lab reports. It now describes what actually exists: the problem and why I'm building it, screenshots of the app, the safety decisions, the evaluation with its limits stated plainly, how to run and deploy it, and what's still missing. The original PRD and architecture documents stay, labelled as the larger plan that Version 1 deliberately narrowed.
