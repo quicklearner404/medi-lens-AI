@@ -659,3 +659,11 @@ The old README described the original plan: Firebase, PostgreSQL, RAG and lab re
 The backend now runs on Render's free plan at **https://medilens-api.onrender.com**, in the US East region. I chose it over a server closer to Pakistan because the phone makes one request, while the server makes several requests per medicine to RxNorm, openFDA and MedlinePlus, which are all in the US. A three-medicine prescription takes about 3 seconds end to end.
 
 The app now uses this address by default, so the APK built by CI works on a phone straight away. The `MEDILENS_API_URL` variable can still point a build somewhere else.
+
+---
+
+## Fixing the first APK build
+
+The first CI run passed analyze and the tests, but failed when building the APK: *"Your project's Gradle version (8.14.0) is lower than Flutter's minimum supported version of 9.3.1."* I had created the project with Flutter 3.41, and CI installs the latest stable release, which is 3.50.
+
+My first idea was to pin CI to 3.41. That doesn't work, because the ML Kit text recognition package I use needs Dart 3.12, and only Flutter 3.50 includes it. So I moved the Android build forward instead. I generated a blank Flutter 3.50 project and compared its Android files with mine. Then I copied over what changed: Gradle 9.5, Android Gradle Plugin 9.3.1, Kotlin 2.4.20, and the new `kotlin { compilerOptions }` block in place of `kotlinOptions`. I kept my own application ID, and removed the template's TODO comments while I was in the file.
