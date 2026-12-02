@@ -1,0 +1,182 @@
+{
+ "medicines": [
+  {
+   "line": "1. Tab Lexapro 10mg 1+0+0 x 1 month",
+   "written_name": "Lexapro",
+   "directions": {
+    "raw": "1. Tab Lexapro 10mg 1+0+0 x 1 month",
+    "form": "tablet",
+    "strength": "10 mg",
+    "dose": 1.0,
+    "dose_unit": "tablet",
+    "times_per_day": 1,
+    "slots": [
+     "morning"
+    ],
+    "every_hours": null,
+    "as_needed": false,
+    "once_only": false,
+    "timing": null,
+    "duration_days": 30,
+    "summary": "1 tablet, once a day (morning), for 1 month."
+   },
+   "recognised": true,
+   "matched_name": "Lexapro",
+   "generic_name": "escitalopram",
+   "match_source": "rxnorm",
+   "info": {
+    "generic_name": "escitalopram",
+    "summary": "Escitalopram is used to treat depression and generalized anxiety disorder (GAD; excessive worry and tension that disrupts daily life and lasts for 6 months or longer). Escitalopram is in a class of antidepressants called selective serotonin reuptake inhibitors (SSRIs). It works by increasing the amount of serotonin, a natural substance in the brain that helps maintain mental balance.",
+    "used_for": "Escitalopram tablets are indicated for the treatment of: major depressive disorder (MDD) in adults and pediatric patients 12 years of age and older. generalized anxiety disorder (GAD) in adults. Additional pediatric use information is approved for AbbVie Inc.'s LEXAPRO (escitalopram) tablets.",
+    "boxed_warning": "SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors .",
+    "key_warnings": [
+     "Serotonin Syndrome: Increased risk when co-administered with other serotonergic agents (e.g., SSRI, SNRI, triptans), but also when taken alone. If it occurs, discontinue Escitalopram tablets and initiate supportive treatment",
+     "Discontinuation syndrome: When discontinuing Escitalopram tablets, reduce dosage gradually whenever possible, and monitor for discontinuation symptoms",
+     "Seizures: Use with care in patients with a history of seizure",
+     "Activation of Mania/Hypomania: Screen patients for bipolar disorder.",
+     "Hyponatremia: Can occur in association with syndrome of inappropriate antidiuretic hormone secretion",
+     "Increased Risk of Bleeding: Concomitant use of nonsteroidal anti-inflammatory drugs, aspirin, other antiplatelet drugs, warfarin and other drugs that affect coagulation may increase risk"
+    ],
+    "stop_gradually": "Discontinuation syndrome: When discontinuing Escitalopram tablets, reduce dosage gradually whenever possible, and monitor for discontinuation symptoms.",
+    "label_date": "2026-10-09",
+    "sources": [
+     {
+      "name": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a603005.html"
+     },
+     {
+      "name": "FDA drug label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=253e8d6c-0c6a-4fa4-83fc-5cfbf4b08c0a"
+     }
+    ]
+   },
+   "needs_review": []
+  },
+  {
+   "line": "2. Tab Esita 10mg OD",
+   "written_name": "Esita",
+   "directions": {
+    "raw": "2. Tab Esita 10mg OD",
+    "form": "tablet",
+    "strength": "10 mg",
+    "dose": null,
+    "dose_unit": null,
+    "times_per_day": 1,
+    "slots": [],
+    "every_hours": null,
+    "as_needed": false,
+    "once_only": false,
+    "timing": null,
+    "duration_days": null,
+    "summary": "Once a day."
+   },
+   "recognised": false,
+   "matched_name": null,
+   "generic_name": null,
+   "match_source": null,
+   "info": null,
+   "needs_review": [
+    "\"Esita\" was not recognised. Check the spelling, or ask your pharmacist for the generic name."
+   ]
+  },
+  {
+   "line": "3. Cap omeprazol 20mg OD AC x 2/52",
+   "written_name": "omeprazol",
+   "directions": {
+    "raw": "3. Cap omeprazol 20mg OD AC x 2/52",
+    "form": "capsule",
+    "strength": "20 mg",
+    "dose": null,
+    "dose_unit": null,
+    "times_per_day": 1,
+    "slots": [],
+    "every_hours": null,
+    "as_needed": false,
+    "once_only": false,
+    "timing": "before meals",
+    "duration_days": 14,
+    "summary": "Once a day, before meals, for 2 weeks."
+   },
+   "recognised": true,
+   "matched_name": "omeprazole",
+   "generic_name": "omeprazole",
+   "match_source": "rxnorm",
+   "info": {
+    "generic_name": "omeprazole",
+    "summary": "Prescription omeprazole is used alone or with other medications to treat the symptoms of gastroesophageal reflux disease (GERD), a condition in which backward flow of acid from the stomach causes heartburn and possible injury of the esophagus (the tube between the throat and stomach) in adults and children 1 year of age and older. Prescription omeprazole is used to treat damage from GERD in adults and children 1 month of age and older. Prescription omeprazole is used to allow the esophagus to heal and prevent further damage to the esophagus in adults and children 1 year of age and older with GERD. Prescription omeprazole is also used to treat conditions in which the stomach produces too much acid such as Zollinger-Ellison syndrome in adults. Prescription omeprazole is also used to treat ulcers (sores in the lining of the stomach or intestine) and it is also used with other medications to treat and prevent the return of ulcers caused by a certain type of bacteria (H. pylori) in adults. Nonprescription (over-the-counter) omeprazole is used to treat frequent heartburn (heartburn that occurs at least 2 or more days a week) in adults. Omeprazole is in a class of medications called proton-pump inhibitors. It works by decreasing the amount of acid made in the stomach.",
+    "used_for": "Omeprazole is a proton pump inhibitor (PPI) indicated for the: \u2022 Treatment of active duodenal ulcer in adults (1.1) \u2022 Eradication of Helicobacter pylori to reduce the risk of duodenal ulcer recurrence in adults (1.2) \u2022 Treatment of active benign gastric ulcer in adults (1.3) \u2022 Treatment of symptomatic gastroesophageal reflux disease (GERD) in patients 2 years of age and older (1.4) \u2022 Maintenance of healing of EE due to acid-mediated GERD in patients 2 years of age and older (1.6) \u2022 Pathologic hypersecretory conditions in adults (1.7) 1.1 Treatment of Active Duodenal Ulcer Omeprazole delayed-release capsules are indicated for short-term treatment of active duodenal ulcer in adults. Most patients heal within four weeks.",
+    "boxed_warning": null,
+    "key_warnings": [
+     "Gastric Malignancy: In adults, symptomatic response does not preclude the presence of gastric malignancy. Consider additional follow-up and diagnostic testing.",
+     "Acute Tubulointerstitial Nephritis: Discontinue treatment and evaluate patients.",
+     "Clostridium difficile-Associated Diarrhea :PPI therapy may be associated with increased risk.",
+     "Bone Fracture: Long-term and multiple daily dose PPI therapy may be associated with an increased risk for osteoporosis-related fractures of the hip, wrist or spine.",
+     "Severe Cutaneous Adverse Reactions: Discontinue at the first signs or symptoms of severe cutaneous adverse reactions or other signs of hypersensitivity and consider further evaluation.",
+     "Cutaneous and Systemic Lupus Erythematosus: Mostly cutaneous; new onset or exacerbation of existing disease; discontinue omeprazole and refer to specialist for evaluation"
+    ],
+    "stop_gradually": null,
+    "label_date": "2026-08-01",
+    "sources": [
+     {
+      "name": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a693050.html"
+     },
+     {
+      "name": "FDA drug label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=062800b1-790a-41c3-a8be-94143d2c7fb6"
+     }
+    ]
+   },
+   "needs_review": [
+    "Read as \"omeprazole\". Please confirm this is correct."
+   ]
+  },
+  {
+   "line": "4. Syp Calpol 5 ml TDS SOS",
+   "written_name": "Calpol",
+   "directions": {
+    "raw": "4. Syp Calpol 5 ml TDS SOS",
+    "form": "syrup",
+    "strength": null,
+    "dose": 5.0,
+    "dose_unit": "ml",
+    "times_per_day": 3,
+    "slots": [],
+    "every_hours": null,
+    "as_needed": true,
+    "once_only": false,
+    "timing": null,
+    "duration_days": null,
+    "summary": "5 ml, three times a day, only when needed."
+   },
+   "recognised": true,
+   "matched_name": "acetaminophen",
+   "generic_name": "acetaminophen",
+   "match_source": "local-brand",
+   "info": {
+    "generic_name": "acetaminophen",
+    "summary": "Acetaminophen is used to relieve mild to moderate pain and to reduce fever. Acetaminophen is in a class of medications called analgesics (pain relievers) and antipyretics (fever reducers). It works by changing the way the body senses pain and by cooling the body.",
+    "used_for": "temporarily relieves minor aches and pains due to: headache toothache the common cold muscular aches backache minor pain of arthritis premenstrual and menstrual cramps temporarily reduces fever",
+    "boxed_warning": null,
+    "key_warnings": [
+     "Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions.",
+     "pain gets worse or lasts more than 10 days fever gets worse or lasts more than 3 days new symptoms occur redness or swelling is present These could be signs of a serious condition."
+    ],
+    "stop_gradually": null,
+    "label_date": "2026-09-16",
+    "sources": [
+     {
+      "name": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+     },
+     {
+      "name": "FDA drug label (DailyMed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c121ff-141d-410b-8632-c884a3909552"
+     }
+    ]
+   },
+   "needs_review": []
+  }
+ ],
+ "disclaimer": "MediLens explains what is written on your prescription using official drug information. It is not medical advice. Do not start, stop or change a medicine without asking your doctor or pharmacist."
+}
