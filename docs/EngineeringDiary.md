@@ -612,3 +612,20 @@ The first complete path through the app: **Home → type or paste → "Explain m
 ### Testing
 
 Widget tests drive the whole path with a fake server: the example prescription is sent and the cards appear (including Lexapro's red banner); empty text is stopped before any request is made; a network failure shows "Could not reach MediLens…".
+
+---
+
+## Scanning a prescription
+
+The home screen now offers **Scan a prescription** (camera) and **Choose a photo** (gallery), next to typing.
+
+- **Text recognition runs on the phone** with Google's ML Kit, which works offline. Only the recognised text is ever sent to the server; the photo stays on the phone. This was the main privacy decision from the start.
+- **Recognised text always goes to "Check the text" first.** One misread letter can turn one medicine into another (I saw this with mefenamic and meclofenamic acid), so the user checks and corrects the text before anything is analysed.
+- If no text can be read, the app says what to try ("good light, the whole prescription in the frame") instead of showing an empty screen.
+- On the web there is no on-device text recognition, so those buttons are hidden and typing still works.
+
+### Testing
+
+The camera and the text recognizer are passed into the home screen, so the tests use a fake photo and a fake reader: the recognised text opens for checking, an unreadable photo shows the advice, cancelling the camera does nothing, and the web version only offers typing.
+
+I can't test real photos here; that needs a phone. Testing on a real device, with real prescriptions in different lighting, is the next important step.
